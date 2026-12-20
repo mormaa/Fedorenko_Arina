@@ -1,0 +1,13 @@
+w move_up
+s move_down
+a move_left
+d move_right
+1 ability1
+2 ability2
+3 ability3
+4 ability4
+i item
+v view
+z save
+x load
+q quit

@@ -1,0 +1,44 @@
+player standard A default
+player enemies A default
+player walls A default
+player statuses A default
+
+ally standard a default
+ally enemies a default
+ally walls a default
+ally statuses a default
+
+enemy standard M default
+enemy enemies M red
+enemy walls M default
+enemy statuses M default
+
+factory standard F default
+factory enemies F default
+factory walls F blue
+factory statuses F default
+
+wall standard X default
+wall enemies X default
+wall walls X blue
+wall statuses X default
+
+floor standard . default
+floor enemies . default
+floor walls . default
+floor statuses . default
+
+slow_floor standard - default
+slow_floor enemies - default
+slow_floor walls - default
+slow_floor statuses - default
+
+very_slow_floor standard ~ default
+very_slow_floor enemies ~ default
+very_slow_floor walls ~ default
+very_slow_floor statuses ~ default
+
+status_cell standard * default
+status_cell enemies * default
+status_cell walls * default
+status_cell statuses * yellow

@@ -1,0 +1,77 @@
+level
+field 8 8
+row 00000000
+row 01111110
+row 01111210
+row 01111110
+row 01111110
+row 01211110
+row 01111110
+row 00000000
+cell_statuses 4
+cell_status 2 2 slow 1
+cell_status 5 2 burn 2 3
+cell_status 2 5 shield 15
+cell_status 3 6 item health 30
+factories 1
+factory 4 4 8 0
+hero 1 1
+enemies 2
+enemy 6 6 1
+enemy 6 1 1
+end
+
+# Уровень 2 — средний: 2 внутренние стены, 3 врага ранга 2, 5 клеток со статусами.
+level
+field 8 8
+row 00000000
+row 01111110
+row 01131110
+row 01100110
+row 01111110
+row 01111110
+row 01111110
+row 00000000
+cell_statuses 5
+cell_status 2 2 burn 3 4
+cell_status 2 5 slow 1
+cell_status 3 4 overload
+cell_status 4 4 shield 20
+cell_status 6 2 item energy 25
+factories 1
+factory 5 4 7 0
+hero 1 1
+enemies 3
+enemy 6 6 2
+enemy 6 1 2
+enemy 1 6 2
+end
+
+# Уровень 3 — сложный: 4 внутренние стены, 4 врага ранга 3, 7 статусов.
+level
+field 8 8
+row 00000000
+row 01111110
+row 01100110
+row 01111310
+row 01121110
+row 01100110
+row 01111110
+row 00000000
+cell_statuses 7
+cell_status 2 2 burn 3 5
+cell_status 2 2 item attack 10 3
+cell_status 5 5 slow 1
+cell_status 6 2 overload
+cell_status 2 3 attack_boost 10 3
+cell_status 5 2 shield 20
+cell_status 4 4 slow 1
+factories 1
+factory 3 6 6 0
+hero 1 1
+enemies 4
+enemy 6 6 3
+enemy 6 1 3
+enemy 1 6 3
+enemy 6 4 3
+end
